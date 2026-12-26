@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Танцующие кубики · zaddebroni</title>
+  <link rel="icon" href="../assets/mark.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="player">
+  <nav><a href="../" class="back"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6"/></svg> Все работы</a><small>Работа 02</small></nav>
+  <div class="controls">
+    <h1>Танцующие кубики</h1>
+    <button id="full" aria-label="На весь экран" title="На весь экран" disabled>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg>
+    </button>
+  </div>
+  <div class="stage">
+    <canvas id="game" width="960" height="600" tabindex="0" aria-label="Танцующие кубики"></canvas>
+    <div id="overlay" role="status"><span>Загрузка…</span><progress max="1" value="0" aria-label="Загрузка"></progress></div>
+  </div>
+  <p>Кубики вращаются и прыгают волной. Движение каждого кубика рассчитывает Unity Job System.</p>
+</main>
+<script src="../play.js" data-build="cubes" data-game="DancingCubes"></script>
+</body>
+</html>
